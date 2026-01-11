@@ -6,6 +6,8 @@ The **VProfile** project is a modern Java web application that demonstrates **cl
 
 ## 🏗️ Architecture
 
+![diagram](deployment/resources/Images/AWS_cloud_native.png)
+
 ### Components
 
 The application consists of four main tiers:

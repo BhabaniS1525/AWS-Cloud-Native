@@ -102,7 +102,7 @@ This significantly reduces **Mean Time to Recovery (MTTR)** and improves overall
 
 ### 🏗️ High-Level Request Flow
 
-> Architecture diagram goes here
+![diagram](../resources/Images/AWS_cloud_native.png)
 
 1. User accesses the application URL
 2. DNS resolution via **Route 53**
